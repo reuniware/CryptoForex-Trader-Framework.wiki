@@ -29,6 +29,5 @@ INELIDA Scanner produces its final results files in the following folder : ./Bin
 The results aggregator consumes the results file that are in ./Binance-and-FTX-API-Work/CCXT_ICHIMOKU/ScanResults
 And produces its result file in : ./Binance-and-FTX-API-Work/CCXT_ICHIMOKU/ScanResultsAnalyzer
 
-To start, let me explain you what you can do with INELIDA Scanner (Ichimoku2022_Multithreaded.py).
 
 
