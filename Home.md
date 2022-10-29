@@ -2,6 +2,7 @@ Welcome to this Wiki dedicated to the Ichimoku Analyst Framework.
 
 My intent is to have a framework for analyzing how efficient can be the use of the Ichimoku Kinko Hyo system.
 
+
 **Targeted audience**
 
 This framework will be useful for Ichimoku Kinko Hyo analysts. It will save you a lot of time. It can scan hundreds of Crypto assets in all the available timeframes of any Crypto Exchange.
@@ -15,6 +16,7 @@ You can use options such as :
 - Scan for assets that have their current price over or under all their Ichimoku Levels.
 
 There are many combinations. Sure that you will find the one that will make you millionnaire ;)
+
 
 **The main components of the ICHIMOKU ANALYST FRAMEWORK**
 
