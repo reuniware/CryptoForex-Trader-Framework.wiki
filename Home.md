@@ -10,7 +10,7 @@ This framework will be useful for Ichimoku Kinko Hyo analysts. It will save you 
 For example, you can use it to scan for all the assets from Binance that are currently getting over their Kumo cloud.
 You can also use it to scan for all the assets that have got over their Kumo cloud and that are still over it.
 You can also scan for all the assets that are getting over their Kijun sen, or have got over their Kijun sen.
-You can do the same but in a downtrend perspective (assets that are currentlu getting under their Kumo cloud etc... etc...).
+You can do the same but in a downtrend perspective (assets that are currently getting under their Kumo cloud etc... etc...).
 You can use options such as : 
 - Scan for assets that have their Chikou Span over or under all their Ichimoku Levels (SSA, SSB, Kijun, Tenkan, Low Price).
 - Scan for assets that have their current price over or under all their Ichimoku Levels.
