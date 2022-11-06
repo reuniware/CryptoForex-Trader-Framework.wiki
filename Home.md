@@ -5,7 +5,7 @@ My intent is to have a framework for analyzing how efficient can be the use of t
 
 **Targeted audience**
 
-This framework will be useful for Ichimoku Kinko Hyo analysts. It will save you a lot of time. It can scan hundreds of Crypto assets in all the available timeframes of any Crypto Exchange.
+This framework will be useful for Ichimoku Kinko Hyo analysts. It will save you a lot of time. It can scan thousands of Crypto assets in all the available timeframes of any Crypto Exchange.
 
 For example, you can use it to scan for all the assets from Binance that are currently getting over their Kumo cloud.
 You can also use it to scan for all the assets that have got over their Kumo cloud and that are still over it.
