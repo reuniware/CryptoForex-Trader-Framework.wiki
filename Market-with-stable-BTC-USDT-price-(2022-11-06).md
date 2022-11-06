@@ -103,7 +103,7 @@ Here's the part of code that implements the "has got over the cloud" criteria :
                     and dframe['close'].iloc[-1] > dframe['ICH_SSA'].iloc[-1]) ) \
                     #and dframe['close'].iloc[-1] > dframe['open'].iloc[-1]
 
-Here's the part of the code that implements the "chikou span is validated" criteria :+1: 
+Here's the part of the code that implements the "chikou span is validated" criteria : 
 
             if chikou_validated_up is True:
                 condition = condition and (chikou > ssa_chikou and chikou > ssb_chikou and chikou > price_high_chikou and chikou > tenkan_chikou and chikou > kijun_chikou)
