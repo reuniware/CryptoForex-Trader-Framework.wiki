@@ -167,3 +167,5 @@ Average evol per group of timeframes (ordered) :
 
 Average total evol for this file 2.65 %
 ****************************************************************************************************
+
+![image](https://user-images.githubusercontent.com/16271697/200188795-f80076e2-2af7-4670-a1bd-3e49be8c9a24.png)
