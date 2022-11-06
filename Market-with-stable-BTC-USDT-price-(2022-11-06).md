@@ -1,4 +1,4 @@
-The 1sd best performing scanned assets seem to be given with the following criterias : 
+The 1st best performing scanned assets seem to be given with the following criterias : 
 
 - Price is getting over the cloud
 - Chikou span is validated
