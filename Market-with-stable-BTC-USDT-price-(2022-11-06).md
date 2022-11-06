@@ -1,4 +1,35 @@
-The best performing scanned assets seem to be given with the following criterias : 
+The 1sd best performing scanned assets seem to be given with the following criterias : 
+
+- Price is getting over the cloud
+- Chikou span is validated
+- Price is validated
+
+PROCESSING 202211060817_scan_binance_usdt_gotc_cvup_pvup.txt
+
+MDT             2022-11-06 07:43:43	[0.03097]         	[0.03198]         	[3.26 %]	[ 1m ]
+
+FOR             2022-11-06 08:05:28	[0.02067]         	[0.02067]         	[0.00 %]             	[ 3m ]
+
+LTO             2022-11-06 07:41:44	[0.0936]          	[0.1198]          	[27.99 %]	[ 5m ]
+
+ATM             2022-11-06 07:56:45	[3.82]            	[3.72]            	[-2.62 %]	[ 4h ]
+
+OG              2022-11-06 07:56:37	[4.459]           	[4.057]           	[-9.02 %]	[ 8h ]
+
+
+Average evol per group of timeframes (ordered) :
+[5m]..............................................27.99%    LTO
+[1m]..............................................3.26%    MDT
+[3m]..............................................0.00%    FOR
+[4h]..............................................-2.62%    ATM
+[8h]..............................................-9.02%    OG
+
+Average total evol for this file 3.92 %
+****************************************************************************************************
+
+
+
+The 2nd best performing scanned assets seem to be given with the following criterias : 
 
 - Price has got over the cloud
 - Chikou Span is validated (above all its Ichimoku levels and the higher price at its location)
