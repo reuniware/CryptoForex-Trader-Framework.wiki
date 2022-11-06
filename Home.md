@@ -34,33 +34,60 @@ And produces its result file in : ./Binance-and-FTX-API-Work/CCXT_ICHIMOKU/ScanR
 DRAFT (SYNTHESE) :
 
 Meilleures évols pour BINANCE :
+
 PROCESSING 202211012305_scan_binance_usdt_hgotc_cvup_pvup.txt
+
 PROCESSING 202210311607_scan_binance_usdt_hgotk_cvup_pvup.txt
+
 PROCESSING 202211012128_scan_binance_usdt_hgotc_pvup.txt
+
 PROCESSING 202210310055_scan_binance_usdt_hgotk_pvup.txt
+
 PROCESSING 202210311519_scan_binance_usdt_hgotk_cvup.txt
+
 PROCESSING 202210310631_scan_binance_usdt_gotk.txt
 
+
 Meilleures évols pour BYBIT :
+
 PROCESSING 202210301418_scan_bybit_usdt_gotc_cvup.txt
+
 PROCESSING 202210301611_scan_bybit_usdt_hgotk_cvup_pvup.txt
+
 PROCESSING 202211011459_scan_bybit_usdt_hgotc_cvup_pvup.txt
+
 PROCESSING 202210310232_scan_bybit_usdt_gotk_cvup_pvup.txt
+
 PROCESSING 202210310926_scan_bybit_usdt_gotk_cvup_pvup.txt
+
 PROCESSING 202210301848_scan_bybit_usdt_gotk_cvup_pvup.txt
+
 PROCESSING 202211011420_scan_bybit_usdt_hgotc_pvup.txt
+
 PROCESSING 202211012011_scan_bybit_usdt_hgotc_cvup.txt
+
 PROCESSING 202211012031_scan_bybit_usdt_hgotc_cvup_pvup.txt
 
+
 Meilleures évols pour GATEIO :
+
 PROCESSING 202211012011_scan_gateio_usdt_gotc_cvup_pvup.txt
+
 PROCESSING 202210300427_scan_gateio_usdt.txt (mais beaucoup trop d'assets)
+
 	[1m 4h 8h 1d].....................................5101.08%    MASK;DARK;MPH				MEILLEUR GROUPE D'ASSETS
+
 PROCESSING 202210300718_scan_gateio_usdt.txt (mais beaucoup trop d'assets)					
+
 	[1m 5m 1h 4h 8h 1d]...............................5056.10%    FXS;MPH					MEILLEUR GROUPE D'ASSETS
+
 	[1m 5m 15m 30m 1h]................................36.56%    PROS;MAPS;MAT;BSCPAD;UPI	MEILLEUR GROUPE JUSTE APRES
+
 PROCESSING 202210291232_scan_gateio_usdt.txt
+
 	[30m 1h 4h 8h 1d].................................2544.33%    FXS;STOS;MPH;TOKE			MEILLEUR GROUPE D'ASSETS
+
 	[10s 1h 4h 8h 1d].................................80.45%    MASK						MEILLEUR GROUPE JUSTE APRES
+
 PROCESSING 202210310907_scan_gateio_usdt_gotc_cvup_pvup.txt
 
