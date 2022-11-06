@@ -85,3 +85,23 @@ Average evol per group of timeframes (ordered) :
 
 Average total evol for this file 2.04 %
 ****************************************************************************************************
+
+Here's the part of code that implements the "has got over the cloud" criteria : 
+
+            elif has_got_over_the_cloud is True:
+                condition = ( (ssb > ssa and dframe['open'].iloc[-3] < dframe['ICH_SSB'].iloc[-3] \
+                    and dframe['close'].iloc[-3] > dframe['ICH_SSB'].iloc[-3] \
+                    and dframe['open'].iloc[-2] > dframe['ICH_SSB'].iloc[-2] \
+                    and dframe['close'].iloc[-2] > dframe['ICH_SSB'].iloc[-2] \
+                    and dframe['open'].iloc[-1] > dframe['ICH_SSB'].iloc[-1] \
+                    and dframe['close'].iloc[-1] > dframe['ICH_SSB'].iloc[-1]) or \
+                    (ssa > ssb and dframe['open'].iloc[-3] < dframe['ICH_SSA'].iloc[-3] \
+                    and dframe['close'].iloc[-3] > dframe['ICH_SSA'].iloc[-3] \
+                    and dframe['open'].iloc[-2] > dframe['ICH_SSA'].iloc[-2] \
+                    and dframe['close'].iloc[-2] > dframe['ICH_SSA'].iloc[-2] \
+                    and dframe['open'].iloc[-1] > dframe['ICH_SSA'].iloc[-1] \
+                    and dframe['close'].iloc[-1] > dframe['ICH_SSA'].iloc[-1]) ) \
+                    #and dframe['close'].iloc[-1] > dframe['open'].iloc[-1]
+
+
+
