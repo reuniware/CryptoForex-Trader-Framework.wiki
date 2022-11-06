@@ -86,7 +86,7 @@ Average evol per group of timeframes (ordered) :
 Average total evol for this file 2.04 %
 ****************************************************************************************************
 
-Here's the part of code that implements the "has got over the cloud" criteria : 
+Here's the part of the code that implements the "has got over the cloud" criteria : 
 
             elif has_got_over_the_cloud is True:
                 condition = ( (ssb > ssa and dframe['open'].iloc[-3] < dframe['ICH_SSB'].iloc[-3] \
