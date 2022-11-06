@@ -1,4 +1,4 @@
-The 1st best performing scanned assets seem to be given with the following criterias : 
+One of the best performing scanned assets seem to be given with the following criterias : 
 
 - Price is getting over the cloud
 - Chikou span is validated
@@ -34,7 +34,7 @@ Average total evol for this file 3.92 %
 
 
 
-The 2nd best performing scanned assets seem to be given with the following criterias : 
+Another one of the best performing scanned assets seem to be given with the following criterias : 
 
 - Price has got over the cloud
 - Chikou Span is validated (above all its Ichimoku levels and the higher price at its location)
@@ -122,3 +122,48 @@ Average evol per group of timeframes (ordered) :
 Average total evol for this file 2.04 %
 ****************************************************************************************************
 
+
+Another one : 
+
+PROCESSING 202211060217_scan_binance_usdt_gotk_cvup_pvup.txt
+
+LTO             2022-11-06 01:41:11	[0.094]           	[0.1203]          	[27.98 %]	[ 1m ]
+
+MASK            2022-11-06 02:01:33	[4.884]           	[5.171]           	[5.88 %]	[ 3m ]
+
+PERL            2022-11-06 01:36:22	[0.02315]         	[0.02292]         	[-0.99 %]	[ 15m ]
+
+AUD             2022-11-06 01:46:50	[0.6459]          	[0.6457]          	[-0.03 %]	[ 30m ]
+
+GMT             2022-11-06 02:14:20	[0.5718]          	[0.5806]          	[1.54 %]	[ 30m ]
+
+APT             2022-11-06 02:17:05	[7.773]           	[7.6937]          	[-1.02 %]	[ 30m 1h ]
+
+C98             2022-11-06 02:03:16	[0.3445]          	[0.3341]          	[-3.02 %]	[ 5m 2h ]
+
+ERN             2022-11-06 02:02:25	[2.755]           	[2.681]           	[-2.69 %]	[ 4h ]
+
+LEVER           2022-11-06 02:16:16	[0.001709]        	[0.001641]        	[-3.98 %]	[ 4h ]
+
+API3            2022-11-06 02:13:01	[2.123]           	[2.016]           	[-5.04 %]	[ 30m 4h ]
+
+Average evol per group of timeframes (ordered) :
+
+[1m]..............................................27.98%    LTO
+
+[3m]..............................................5.88%    MASK
+
+[30m].............................................0.75%    AUD;GMT
+
+[15m].............................................-0.99%    PERL
+
+[30m 1h]..........................................-1.02%    APT
+
+[5m 2h]...........................................-3.02%    C98
+
+[4h]..............................................-3.33%    ERN;LEVER
+
+[30m 4h]..........................................-5.04%    API3
+
+Average total evol for this file 2.65 %
+****************************************************************************************************
