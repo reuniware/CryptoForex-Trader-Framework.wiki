@@ -168,8 +168,11 @@ Average evol per group of timeframes (ordered) :
 Average total evol for this file 2.65 %
 ****************************************************************************************************
 
+Following results are relative to the 11/06/2022 at approximatively 19:30/19:45
+
 ![image](https://user-images.githubusercontent.com/16271697/200188795-f80076e2-2af7-4670-a1bd-3e49be8c9a24.png)
 
 ![image](https://user-images.githubusercontent.com/16271697/200188939-03a15ba8-d0b0-4fb8-b3f0-a83b533e93d9.png)
 
+![image](https://user-images.githubusercontent.com/16271697/200189082-e9f2ab2b-2598-4770-b987-8c2d2089307c.png)
 
