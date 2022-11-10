@@ -1,5 +1,7 @@
 Bonjour! Alors avant tout il faut connaître le système Ichimoku Kinko Hyo pour utiliser au mieux cet outil.
 
+LE SCANNER "Ichimoku2022_Multithread.py"
+
 Il faut que vous sachiez quel critère vous voulez appliquer dans votre recherche d'actifs. Par exemple vous pouvez rechercher selon le critère "le prix de l'actif passe au-dessus du nuage Ichimoku" dont vous utilisez l'option -gotc ("getting over the cloud").
 
 Vous allez avoir une liste des actifs qui passent au-dessus de leur nuage Ichimoku et pour chacun d'eux une liste d'unités de temps sur lesquelles l'actif passe au-dessus de son nuage Ichimoku...
