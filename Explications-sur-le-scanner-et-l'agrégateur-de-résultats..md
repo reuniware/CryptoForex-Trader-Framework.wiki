@@ -15,3 +15,5 @@ Vous pouvez utiliser uniquement le scanner à intervalle régulier et ne vous ar
 L'AGREGATEUR DE RESULTATS "analyze-scan-results.py"
 
 L'agrégateur de résultats est utile dans une perspective plus avancée. Par exemple vous scannez le marché le 01/11, puis vous scannez à nouveau le marché le 02/11. Vous allez pouvoir, quelques jours après, par exemple le 05/11, lancer l'agrégateur de résultats et avoir un état des lieux de l'évolution de chaque actif détecté le 01/11 et 02/11 par rapport au moment présent.
+
+L'agrégateur de résultats va pouvoir vous aider à faire des statistiques sur les différentes combinaisons détectées et d'identifier la meilleure. Bien sûr il faudra prendre en compte d'autres aspects extérieurs à ce que le système Ichimoku vous donne comme information, comme l'état du marché, les news etc...
