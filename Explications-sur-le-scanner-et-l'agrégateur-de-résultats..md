@@ -10,8 +10,8 @@ Déjà avec ça vous pouvez aller vérifier visuellement sur TradingView chaque 
 
 Toute cette partie est réalisée par le scanner (Ichimoku2022_Multithreaded.py) et le résultat d'un scan est écrit dans le répertoire "ScanResults".
 
-L'AGREGATEUR DE RESULTATS analyze-scan-results.py
-
 Vous pouvez utiliser uniquement le scanner à intervalle régulier et ne vous arrêter qu'à cette utilisation (scanner le marché pour des actifs correspondant à un ou plusieurs critères Ichimoku et aller vérifier chaque actif détecté) ; Dans ce cas d'utilisation, ce que vous apporte l'outil est un gain de temps énorme (il va scanner des centaines voire des milliers d'actifs et vous informer de ceux qui correspondent aux critères que vous recherchez).
+
+L'AGREGATEUR DE RESULTATS analyze-scan-results.py
 
 L'agrégateur de résultats est utile dans une perspective plus avancée. Par exemple vous scannez le marché le 01/11, puis vous scannez à nouveau le marché le 02/11. Vous allez pouvoir, quelques jours après, par exemple le 05/11, lancer l'agrégateur de résultats et avoir un état des lieux de l'évolution de chaque actif détecté le 01/11 et 02/11 par rapport au moment présent.
