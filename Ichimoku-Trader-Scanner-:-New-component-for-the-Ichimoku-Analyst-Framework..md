@@ -16,3 +16,7 @@ In this case, it will scan for assets that :
 - In the specified timeframes, here : 1d, 4h, 2h, 1h, 1h, 15m, 5m (-tf 1d,4h,2h,1h,15m,5m) 
 - On Binance Exchange (-e binance)
 - And will scan in loop (-l)
+
+You can also track only one asset, eg. BTCPERP on Bybit :
+python Ichimoku2022_Multithreaded_2.py -e bybit-f BTCPERP -tf 4h,1h,15m,5m,1m -l -up -down
+
