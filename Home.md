@@ -15,6 +15,7 @@ Voici quelques concepts clés dans le trading ICT qui illustrent la recherche de
 L'objectif principal des traders ICT est d'exploiter ces inefficiences en utilisant une analyse technique avancée pour anticiper les mouvements de prix et obtenir un avantage sur le marché.
 
 
+
 *PRIX QUI BAISSE JUSQU'A LA MOITIE D'UN ORDER BLOCK AVANT DE REMONTER*
 
 Les institutions financières et les banques ont des objectifs stratégiques lorsqu'elles manipulent les prix, notamment lorsqu'elles font baisser le prix jusqu'à la moitié d'un order block avant de le faire remonter. Voici quelques raisons expliquant cette stratégie :
