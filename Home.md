@@ -1,3 +1,5 @@
+*INTRODUCTION*
+
 En trading ICT (Inner Circle Trader), on cherche souvent à exploiter les inefficiences du marché. L'approche ICT, développée par Michael J. Huddleston, se concentre sur l'identification des zones de déséquilibre dans le marché, où les prix sont susceptibles de se déplacer de manière prévisible en raison de l'accumulation ou de la distribution de positions par de grands participants du marché (comme les institutions financières).
 
 Voici quelques concepts clés dans le trading ICT qui illustrent la recherche des inefficiences de marché :
