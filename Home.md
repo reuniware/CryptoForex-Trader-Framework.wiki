@@ -39,6 +39,8 @@ Les institutions financières et les banques ont des objectifs stratégiques lor
 
 En résumé, les institutions et les banques utilisent ces stratégies pour accumuler des positions à des prix avantageux, piéger les traders de détail, gérer la liquidité, tester des niveaux techniques, et optimiser leurs profits. Ces actions sont souvent réalisées avec une compréhension approfondie des dynamiques du marché et des comportements des autres participants.
 
+*Interbank price delivery algorithm*
+
 An interbank price delivery algorithm is a complex system used in the financial industry to facilitate the exchange of prices and liquidity between banks and other financial institutions. Here's a high-level overview of how such an algorithm might work:
 
 **Overview**
