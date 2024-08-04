@@ -88,7 +88,7 @@ Interbank price delivery algorithms often employ advanced technologies, includin
 4. **Low-latency networking**: High-speed networking to support real-time communication and trade execution.
 5. **Blockchain**: Distributed ledger technology to facilitate secure and transparent trade execution and settlement.
 
-****MiFID II and Dodd-Frank****
+***MiFID II and Dodd-Frank***
 
 MiFID II and Dodd-Frank are two significant regulatory frameworks that have impacted the financial industry in recent years. Here's an overview of each:
 
